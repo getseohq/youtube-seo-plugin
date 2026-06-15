@@ -1,0 +1,13 @@
+{
+  "name": "youtube-seo",
+  "version": "1.0.0",
+  "description": "Free YouTube SEO toolkit — audit videos with real data, optimize titles and descriptions, generate tags, and improve rankings directly in your editor.",
+  "author": {
+    "name": "getseo.pro",
+    "url": "https://getseo.pro"
+  },
+  "homepage": "https://getseo.pro",
+  "repository": "https://github.com/getseohq/youtube-seo-plugin",
+  "license": "MIT",
+  "keywords": ["youtube", "seo", "video", "audit", "optimization", "tags", "ranking"]
+}
